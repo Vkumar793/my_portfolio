@@ -530,21 +530,13 @@
   }
   .skill-card:hover .skill-cat-icon { transform: rotate(-5deg) scale(1.05); }
   .skill-cat-name { font-size: 15px; font-weight: 700; color: var(--text-primary); }
-  .skill-row { margin-bottom: 20px; }
-  .skill-row-header { display: flex; justify-content: space-between; margin-bottom: 8px; }
-  .skill-name { font-size: 13px; font-weight: 500; color: var(--text-secondary); }
-  .skill-pct { font-size: 13px; font-weight: 700; color: var(--amber); font-family: 'DM Mono', monospace; }
-  .skill-bar { height: 6px; background: var(--cream-dark); border-radius: 3px; overflow: hidden; position: relative; }
-  .skill-fill {
-    height: 100%;
-    background: linear-gradient(90deg, var(--slate-light), var(--amber), #F0C060);
-    background-size: 200% 100%;
-    border-radius: 3px; width: 0;
-    transition: width 1.4s var(--transition-smooth);
-    position: relative;
+  .skill-tags { display: flex; flex-wrap: wrap; gap: 9px; }
+  .skill-tag {
+    display: inline-flex; align-items: center; padding: 8px 12px;
+    background: var(--cream-dark); border: 1px solid var(--border);
+    border-radius: 999px; color: var(--text-secondary); font-size: 12px;
+    line-height: 1.4; font-weight: 500;
   }
-  .skill-fill.animated { animation: skillShimmer 2s 1.4s infinite; }
-  @keyframes skillShimmer { 0%{background-position:200% 0} 50%{background-position:-200% 0} 100%{background-position:200% 0} }
 
   /* CERTS */
   #certifications { background: var(--cream); }
@@ -1188,7 +1180,7 @@
 <!-- SKILLS -->
 <section id="skills">
   <div class="container">
-    <span class="section-label reveal">Technical Proficiency</span>
+    <span class="section-label reveal">Technical Expertise</span>
     <h2 class="section-title reveal">Skills &amp; <span class="amber">Tools</span></h2>
     <div class="divider reveal"></div>
     <div class="skills-grid" id="skillsGrid">
@@ -1196,12 +1188,15 @@
       <div class="skill-card reveal-scale">
         <div class="skill-cat-header">
           <div class="skill-cat-icon">⚙️</div>
-          <div class="skill-cat-name">Automation &amp; Programming</div>
+          <div class="skill-cat-name">Automation Testing</div>
         </div>
-        <div class="skill-row"><div class="skill-row-header"><span class="skill-name">Copado Robotic Testing (CRT)</span><span class="skill-pct">92%</span></div><div class="skill-bar"><div class="skill-fill" data-width="92"></div></div></div>
-        <div class="skill-row"><div class="skill-row-header"><span class="skill-name">Automation Script Maintenance</span><span class="skill-pct">88%</span></div><div class="skill-bar"><div class="skill-fill" data-width="88"></div></div></div>
-        <div class="skill-row"><div class="skill-row-header"><span class="skill-name">Data-Driven Testing</span><span class="skill-pct">86%</span></div><div class="skill-bar"><div class="skill-fill" data-width="86"></div></div></div>
-        <div class="skill-row"><div class="skill-row-header"><span class="skill-name">Keyword-Driven Frameworks</span><span class="skill-pct">88%</span></div><div class="skill-bar"><div class="skill-fill" data-width="88"></div></div></div>
+        <div class="skill-tags">
+          <span class="skill-tag">Copado Robotic Testing (CRT)</span>
+          <span class="skill-tag">Test Automation Framework Design</span>
+          <span class="skill-tag">Automation Script Development &amp; Maintenance</span>
+          <span class="skill-tag">Data-Driven Testing</span>
+          <span class="skill-tag">Keyword-Driven Testing</span>
+        </div>
       </div>
 
       <div class="skill-card reveal-scale">
@@ -1209,11 +1204,28 @@
           <div class="skill-cat-icon">☁️</div>
           <div class="skill-cat-name">Salesforce &amp; CRM</div>
         </div>
-        <div class="skill-row"><div class="skill-row-header"><span class="skill-name">Salesforce Sales Cloud</span><span class="skill-pct">90%</span></div><div class="skill-bar"><div class="skill-fill" data-width="90"></div></div></div>
-        <div class="skill-row"><div class="skill-row-header"><span class="skill-name">Agentforce Response Testing</span><span class="skill-pct">86%</span></div><div class="skill-bar"><div class="skill-fill" data-width="86"></div></div></div>
-        <div class="skill-row"><div class="skill-row-header"><span class="skill-name">CRM Testing &amp; Workflow</span><span class="skill-pct">88%</span></div><div class="skill-bar"><div class="skill-fill" data-width="88"></div></div></div>
-        <div class="skill-row"><div class="skill-row-header"><span class="skill-name">Validation Rules &amp; Flows</span><span class="skill-pct">85%</span></div><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div></div>
-        <div class="skill-row"><div class="skill-row-header"><span class="skill-name">Integration Testing</span><span class="skill-pct">82%</span></div><div class="skill-bar"><div class="skill-fill" data-width="82"></div></div></div>
+        <div class="skill-tags">
+          <span class="skill-tag">Salesforce Sales Cloud</span>
+          <span class="skill-tag">CRM Functional Testing</span>
+          <span class="skill-tag">Salesforce Flows &amp; Workflows</span>
+          <span class="skill-tag">Validation Rules</span>
+          <span class="skill-tag">Approval Processes</span>
+          <span class="skill-tag">Object Relationships</span>
+          <span class="skill-tag">Integration Testing</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal-scale">
+        <div class="skill-cat-header">
+          <div class="skill-cat-icon">✨</div>
+          <div class="skill-cat-name">AI &amp; Agentforce Testing</div>
+        </div>
+        <div class="skill-tags">
+          <span class="skill-tag">Agentforce Response Validation</span>
+          <span class="skill-tag">AI-Generated Output Testing</span>
+          <span class="skill-tag">Response Accuracy &amp; Expected-Behaviour Validation</span>
+          <span class="skill-tag">AI-Assisted Test Case &amp; Script Generation</span>
+        </div>
       </div>
 
       <div class="skill-card reveal-scale">
@@ -1221,10 +1233,15 @@
           <div class="skill-cat-icon">🗄️</div>
           <div class="skill-cat-name">ETL &amp; Data Testing</div>
         </div>
-        <div class="skill-row"><div class="skill-row-header"><span class="skill-name">BigQuery SQL</span><span class="skill-pct">85%</span></div><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div></div>
-        <div class="skill-row"><div class="skill-row-header"><span class="skill-name">ETL Pipeline Testing</span><span class="skill-pct">83%</span></div><div class="skill-bar"><div class="skill-fill" data-width="83"></div></div></div>
-        <div class="skill-row"><div class="skill-row-header"><span class="skill-name">Source-to-Target Validation</span><span class="skill-pct">87%</span></div><div class="skill-bar"><div class="skill-fill" data-width="87"></div></div></div>
-        <div class="skill-row"><div class="skill-row-header"><span class="skill-name">Data Reconciliation</span><span class="skill-pct">82%</span></div><div class="skill-bar"><div class="skill-fill" data-width="82"></div></div></div>
+        <div class="skill-tags">
+          <span class="skill-tag">BigQuery SQL</span>
+          <span class="skill-tag">ETL Testing</span>
+          <span class="skill-tag">Data Validation</span>
+          <span class="skill-tag">Data Reconciliation</span>
+          <span class="skill-tag">Source-to-Target Validation</span>
+          <span class="skill-tag">Google Cloud Platform (GCP)</span>
+          <span class="skill-tag">Google Cloud Storage (GCS)</span>
+        </div>
       </div>
 
       <div class="skill-card reveal-scale">
@@ -1232,21 +1249,36 @@
           <div class="skill-cat-icon">🔁</div>
           <div class="skill-cat-name">QA Methodology</div>
         </div>
-        <div class="skill-row"><div class="skill-row-header"><span class="skill-name">Regression &amp; UAT</span><span class="skill-pct">93%</span></div><div class="skill-bar"><div class="skill-fill" data-width="93"></div></div></div>
-        <div class="skill-row"><div class="skill-row-header"><span class="skill-name">Test Planning &amp; RTM</span><span class="skill-pct">90%</span></div><div class="skill-bar"><div class="skill-fill" data-width="90"></div></div></div>
-        <div class="skill-row"><div class="skill-row-header"><span class="skill-name">Agile/Scrum QA</span><span class="skill-pct">88%</span></div><div class="skill-bar"><div class="skill-fill" data-width="88"></div></div></div>
-        <div class="skill-row"><div class="skill-row-header"><span class="skill-name">Defect Management</span><span class="skill-pct">90%</span></div><div class="skill-bar"><div class="skill-fill" data-width="90"></div></div></div>
+        <div class="skill-tags">
+          <span class="skill-tag">Functional Testing</span>
+          <span class="skill-tag">Regression Testing</span>
+          <span class="skill-tag">System Testing</span>
+          <span class="skill-tag">Integration Testing</span>
+          <span class="skill-tag">End-to-End Testing</span>
+          <span class="skill-tag">Test Planning &amp; Case Design</span>
+          <span class="skill-tag">Test Execution</span>
+          <span class="skill-tag">UAT</span>
+          <span class="skill-tag">Smoke Testing</span>
+          <span class="skill-tag">Sanity Testing</span>
+          <span class="skill-tag">Defect Management</span>
+          <span class="skill-tag">Requirements Traceability Matrix (RTM)</span>
+          <span class="skill-tag">Agile (Scrum)</span>
+        </div>
       </div>
 
       <div class="skill-card reveal-scale">
         <div class="skill-cat-header">
-          <div class="skill-cat-icon">🌐</div>
-          <div class="skill-cat-name">Cloud &amp; DevOps</div>
+          <div class="skill-cat-icon">🔀</div>
+          <div class="skill-cat-name">Version Control &amp; Release Management</div>
         </div>
-        <div class="skill-row"><div class="skill-row-header"><span class="skill-name">Google Cloud Platform (GCP)</span><span class="skill-pct">80%</span></div><div class="skill-bar"><div class="skill-fill" data-width="80"></div></div></div>
-        <div class="skill-row"><div class="skill-row-header"><span class="skill-name">Git / GitHub</span><span class="skill-pct">86%</span></div><div class="skill-bar"><div class="skill-fill" data-width="86"></div></div></div>
-        <div class="skill-row"><div class="skill-row-header"><span class="skill-name">Pull Requests &amp; Code Reviews</span><span class="skill-pct">84%</span></div><div class="skill-bar"><div class="skill-fill" data-width="84"></div></div></div>
-        <div class="skill-row"><div class="skill-row-header"><span class="skill-name">Cloud Storage (GCS)</span><span class="skill-pct">75%</span></div><div class="skill-bar"><div class="skill-fill" data-width="75"></div></div></div>
+        <div class="skill-tags">
+          <span class="skill-tag">Git &amp; GitHub</span>
+          <span class="skill-tag">Branch Management</span>
+          <span class="skill-tag">Pull Requests</span>
+          <span class="skill-tag">Code Reviews</span>
+          <span class="skill-tag">Code Merging</span>
+          <span class="skill-tag">Release Management</span>
+        </div>
       </div>
 
       <div class="skill-card reveal-scale">
@@ -1254,11 +1286,16 @@
           <div class="skill-cat-icon">🛠️</div>
           <div class="skill-cat-name">Tools &amp; Platforms</div>
         </div>
-        <div class="skill-row"><div class="skill-row-header"><span class="skill-name">JIRA</span><span class="skill-pct">92%</span></div><div class="skill-bar"><div class="skill-fill" data-width="92"></div></div></div>
-        <div class="skill-row"><div class="skill-row-header"><span class="skill-name">qTest</span><span class="skill-pct">86%</span></div><div class="skill-bar"><div class="skill-fill" data-width="86"></div></div></div>
-        <div class="skill-row"><div class="skill-row-header"><span class="skill-name">IBM RTC / IBM RQM</span><span class="skill-pct">80%</span></div><div class="skill-bar"><div class="skill-fill" data-width="80"></div></div></div>
-        <div class="skill-row"><div class="skill-row-header"><span class="skill-name">GitHub Copilot / Copado AI</span><span class="skill-pct">75%</span></div><div class="skill-bar"><div class="skill-fill" data-width="75"></div></div></div>
-        <div class="skill-row"><div class="skill-row-header"><span class="skill-name">MS Excel (Reporting)</span><span class="skill-pct">85%</span></div><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div></div>
+        <div class="skill-tags">
+          <span class="skill-tag">Jira</span>
+          <span class="skill-tag">qTest</span>
+          <span class="skill-tag">IBM RTC</span>
+          <span class="skill-tag">IBM RQM</span>
+          <span class="skill-tag">GitHub Copilot</span>
+          <span class="skill-tag">Copado AI</span>
+          <span class="skill-tag">In-House AI Agents</span>
+          <span class="skill-tag">MS Excel</span>
+        </div>
       </div>
 
     </div>
@@ -1666,24 +1703,6 @@
     });
   }, { threshold: 0.5 });
   sectionLabels.forEach(function(el) { labelObserver.observe(el); });
-
-  // ==========================================
-  // SKILL BARS ANIMATION
-  // ==========================================
-  const skillFills = document.querySelectorAll('.skill-fill');
-  const skillObserver = new IntersectionObserver(function(entries) {
-    entries.forEach(function(entry) {
-      if (entry.isIntersecting) {
-        const width = entry.target.getAttribute('data-width');
-        entry.target.style.width = width + '%';
-        setTimeout(function() {
-          entry.target.classList.add('animated');
-        }, 1500);
-        skillObserver.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.3 });
-  skillFills.forEach(function(el) { skillObserver.observe(el); });
 
   // ==========================================
   // COUNTER ANIMATION
